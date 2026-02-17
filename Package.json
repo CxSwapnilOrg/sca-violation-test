@@ -1,0 +1,14 @@
+{
+  "name": "sca-test-repo",
+  "version": "1.0.0",
+  "description": "Repository for testing SCA policy violations",
+  "main": "index.js",
+  "dependencies": {
+    "@acitons/artifact": "4.0.12",
+    "lodash": "4.17.4",
+    "screenres": "0.6.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
